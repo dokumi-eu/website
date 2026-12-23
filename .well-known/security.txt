@@ -3,5 +3,5 @@
 Contact: mailto:security@dokumi.eu
 Expires: 2027-06-21T00:00:00Z
 Preferred-Languages: en, cs
-Policy: https://dokumi-eu.github.io/website/security/
-Canonical: https://dokumi-eu.github.io/website/.well-known/security.txt
+Policy: https://dokumi.eu/security/
+Canonical: https://dokumi.eu/.well-known/security.txt
