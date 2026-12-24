@@ -6,8 +6,8 @@
 <title data-rh="true">Bezpečnost a suverenita | Dokumi</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://dokumi.eu/cs/social.png"><meta data-rh="true" name="twitter:image" content="https://dokumi.eu/cs/social.png"><meta data-rh="true" property="og:url" content="https://dokumi.eu/cs/security/"><meta data-rh="true" property="og:locale" content="cs"><meta data-rh="true" property="og:locale:alternate" content="en"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="pl"><meta data-rh="true" property="og:locale:alternate" content="sk"><meta data-rh="true" name="docusaurus_locale" content="cs"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="cs"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:site_name" content="Dokumi"><meta data-rh="true" property="og:title" content="Bezpečnost a suverenita | Dokumi"><meta data-rh="true" name="description" content="Evropské, open source a pod vaší kontrolou – jak Dokumi udržuje vaše dokumenty a data u vás."><meta data-rh="true" property="og:description" content="Evropské, open source a pod vaší kontrolou – jak Dokumi udržuje vaše dokumenty a data u vás."><link data-rh="true" rel="icon" href="/cs/brand/dokumi-symbol.svg"><link data-rh="true" rel="canonical" href="https://dokumi.eu/cs/security/"><link data-rh="true" rel="alternate" href="https://dokumi.eu/security/" hreflang="en"><link data-rh="true" rel="alternate" href="https://dokumi.eu/cs/security/" hreflang="cs"><link data-rh="true" rel="alternate" href="https://dokumi.eu/de/security/" hreflang="de"><link data-rh="true" rel="alternate" href="https://dokumi.eu/pl/security/" hreflang="pl"><link data-rh="true" rel="alternate" href="https://dokumi.eu/sk/security/" hreflang="sk"><link data-rh="true" rel="alternate" href="https://dokumi.eu/security/" hreflang="x-default"><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;">
 <meta name="referrer" content="no-referrer">
 <script src="/language.js" data-base-url="/" data-locales="en cs de pl sk"></script><link rel="stylesheet" href="/cs/assets/css/styles.bd74a584.css">
-<script src="/cs/assets/js/runtime~main.35dce24d.js" defer="defer"></script>
-<script src="/cs/assets/js/main.bbac81a6.js" defer="defer"></script>
+<script src="/cs/assets/js/runtime~main.d3adcba9.js" defer="defer"></script>
+<script src="/cs/assets/js/main.a51a355f.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -40,7 +40,7 @@ zpracováním i zálohami výhradně v Evropské unii nebo Evropském hospodář
 <li class="">Každý container image, který projekt sestaví, je podepsaný klíčem projektu a má přiložený software bill of
 materials (SBOM): seznam všech komponent, které obsahuje, takže je můžete porovnat se známými zranitelnostmi.</li>
 <li class="">Každá změna se kontroluje dříve, než se stane součástí Dokumi: automatickými testy, skenováním známých zranitelností
-a licencí a hledáním uniklých hesel nebo klíčů. Každý týden navíc proběhne bezpečnostní sken běžícího webového
+a licencí a hledáním uniklých secretů (hesel a klíčů). Každý týden navíc proběhne bezpečnostní sken běžícího webového
 rozhraní a API.</li>
 <li class="">Releasy mají být podepsané stejným způsobem a mít vlastní SBOM, podpisy, které ověříte i bez připojení k internetu,
 a záznam o tom, jak byl každý release sestavený. První release je teprve před námi.</li>
@@ -50,7 +50,7 @@ a záznam o tom, jak byl každý release sestavený. První release je teprve p�
 <section data-site-section="vulnerabilities"><h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vulnerabilities">Nahlášení zranitelnosti<a href="#vulnerabilities" class="hash-link" aria-label="Přímý odkaz na Nahlášení zranitelnosti" title="Přímý odkaz na Nahlášení zranitelnosti" translate="no">​</a></h2><p>Pokud v Dokumi najdete bezpečnostní problém, napište prosím na <a href="mailto:security@dokumi.eu">security@dokumi.eu</a> a nehlaste ho veřejně.
 <!-- -->Bezpečnostní politika projektu (SECURITY.md)<!-- --> (<a href="mailto:info@dokumi.eu?subject=Access%20to%20the%20Dokumi%20repository" data-site-repository-request="">přístup na vyžádání</a>)<!-- --> stanovuje, co následuje:</p><ul>
 <li class="">vaše hlášení potvrdíme do tří pracovních dnů;</li>
-<li class="">kritický nebo aktivně zneužívaný problém dostane po potvrzení do 72 hodin dočasné opatření (mitigaci)
+<li class="">kritický nebo aktivně zneužívaný problém dostane po potvrzení do 72 hodin mitigaci
 a do sedmi dnů opravu;</li>
 <li class="">problém zveřejníme v koordinaci s vámi, nejpozději do 90 dnů;</li>
 <li class="">opravy vycházejí pro všechny současně, bez přednostního přístupu pro platící zákazníky, a bezpečnostní aktualizace
@@ -58,11 +58,11 @@ jsou zdarma.</li>
 </ul></section>
 <section data-site-section="evidence"><h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="evidence">Důkazy a uchovávání v kostce<a href="#evidence" class="hash-link" aria-label="Přímý odkaz na Důkazy a uchovávání v kostce" title="Přímý odkaz na Důkazy a uchovávání v kostce" translate="no">​</a></h2><p>Archiv je jen tak dobrý, jak dobré důkazy dokáže poskytnout. Toto Dokumi nabízí už dnes:</p><ul>
 <li class=""><strong>Auditní záznam.</strong> Každá změna a každé přihlášení se zaznamenává: kdo co udělal, kdy a s jakým výsledkem. Auditoři
-v něm mohou vyhledávat, exportovat ho a průběžně ho předávat do systému pro bezpečnostní monitoring.</li>
-<li class=""><strong>Kontroly integrity.</strong> Každý uložený soubor se uchovává se svým kontrolním součtem a kontroly integrity soubory
+v něm mohou vyhledávat, exportovat ho a průběžně ho předávat do systému pro bezpečnostní monitoring (SIEM).</li>
+<li class=""><strong>Kontroly integrity.</strong> Každý uložený soubor se uchovává se svým checksumem a kontroly integrity soubory
 znovu načítají a hlásí každý soubor, který se změnil nebo chybí.</li>
-<li class=""><strong>Časová razítka.</strong> Archiv každou hodinu shrne kontrolní součty nově uložených souborů do hashového stromu a jeho
-kořen nechá opatřit časovým razítkem podle RFC 3161 od autority časových razítek, kterou zvolí provozovatel. Správci
+<li class=""><strong>Časová razítka.</strong> Archiv každou hodinu shrne checksumy nově uložených souborů do hash tree a jeho
+root nechá opatřit časovým razítkem podle RFC 3161 od autority časových razítek, kterou zvolí provozovatel. Správci
 každou autoritu vidí a mohou ji otestovat.</li>
 </ul><figure class="site-screenshot" data-screenshot="core-audit-trail" style="aspect-ratio:1440 / 900"><noscript><picture><source media="(max-width: 720px)" srcset="/cs/screenshots/core-audit-trail.cs.narrow.webp" width="720" height="450" type="image/webp"><img src="/cs/screenshots/core-audit-trail.cs.webp" width="1440" height="900" alt="Auditní záznam organizace v Dokumi: přihlášení a změny s časem, událostí, osobou, objektem a výsledkem." loading="lazy" decoding="async"></picture></noscript></figure><p>Plánováno pro archiv:</p><ul>
 <li class=""><strong>doby uložení</strong>, které vynucuje samo úložiště, takže nikdo nemůže dokument smazat ani změnit, dokud jeho doba

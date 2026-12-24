@@ -6,8 +6,8 @@
 <title data-rh="true">Jak to funguje | Dokumi</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://dokumi.eu/cs/social.png"><meta data-rh="true" name="twitter:image" content="https://dokumi.eu/cs/social.png"><meta data-rh="true" property="og:url" content="https://dokumi.eu/cs/how-it-works/"><meta data-rh="true" property="og:locale" content="cs"><meta data-rh="true" property="og:locale:alternate" content="en"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="pl"><meta data-rh="true" property="og:locale:alternate" content="sk"><meta data-rh="true" name="docusaurus_locale" content="cs"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="cs"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:site_name" content="Dokumi"><meta data-rh="true" property="og:title" content="Jak to funguje | Dokumi"><meta data-rh="true" name="description" content="Jak je Dokumi postavené, kde běží a na kterých otevřených standardech a veřejném API stojí."><meta data-rh="true" property="og:description" content="Jak je Dokumi postavené, kde běží a na kterých otevřených standardech a veřejném API stojí."><link data-rh="true" rel="icon" href="/cs/brand/dokumi-symbol.svg"><link data-rh="true" rel="canonical" href="https://dokumi.eu/cs/how-it-works/"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="en"><link data-rh="true" rel="alternate" href="https://dokumi.eu/cs/how-it-works/" hreflang="cs"><link data-rh="true" rel="alternate" href="https://dokumi.eu/de/how-it-works/" hreflang="de"><link data-rh="true" rel="alternate" href="https://dokumi.eu/pl/how-it-works/" hreflang="pl"><link data-rh="true" rel="alternate" href="https://dokumi.eu/sk/how-it-works/" hreflang="sk"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="x-default"><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;">
 <meta name="referrer" content="no-referrer">
 <script src="/language.js" data-base-url="/" data-locales="en cs de pl sk"></script><link rel="stylesheet" href="/cs/assets/css/styles.bd74a584.css">
-<script src="/cs/assets/js/runtime~main.35dce24d.js" defer="defer"></script>
-<script src="/cs/assets/js/main.bbac81a6.js" defer="defer"></script>
+<script src="/cs/assets/js/runtime~main.d3adcba9.js" defer="defer"></script>
+<script src="/cs/assets/js/main.a51a355f.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -29,13 +29,13 @@ funkce jednotlivých modulů jsou dostupné už dnes a které jsou teprve pláno
 <li class=""><strong>Veřejné API</strong>: vše, co Dokumi umí, nabízí přes jedno zdokumentované rozhraní. Webové rozhraní nemá žádné
 neveřejné zkratky, takže co člověk udělá v prohlížeči, může přes API udělat i jiná aplikace.</li>
 <li class=""><strong>Moduly</strong>: Core (uživatelé, oprávnění, auditní záznam, vyhledávání), Content (dokumenty, složky, pracovní prostory,
-verze), Flow (schvalování a firemní procesy), Pipeline (příjem, rozpoznávání textu a vytěžování dat), Compose
+verze), Flow (schvalování a firemní procesy), Pipeline (příjem, OCR a vytěžování dat), Compose
 (dokumenty generované ze šablon), Archive a Records (dlouhodobé ukládání a doby uložení), integrace se SAP a další
 integrace (Integrations). Všechny moduly jsou součástí jednoho softwaru; žádné samostatné edice neexistují.</li>
 <li class=""><strong>Databáze</strong>: PostgreSQL uchovává informace o každém dokumentu: jeho atributy, oprávnění a historii.</li>
 <li class=""><strong>Vyhledávací index</strong>: index kompatibilní s OpenSearch. Vyhledávání v textu a atributech dokumentů, vždy omezené na
 to, co smí daný člověk vidět, je plánované pro pilotní fázi.</li>
-<li class=""><strong>Úložiště souborů</strong>: samotné soubory jsou uložené na disku, v objektovém úložišti kompatibilním s S3 nebo v Azure
+<li class=""><strong>Úložiště souborů</strong>: samotné soubory jsou uložené na disku, v object storage kompatibilním s S3 nebo v Azure
 Blob Storage.</li>
 <li class=""><strong>Přihlášení a identity</strong>: lidé se přihlašují přes identity broker, který je součástí Dokumi, pomocí
 otevřeného standardu OpenID Connect. Napojení vašeho vlastního adresáře, například Microsoft Entra ID nebo Active
@@ -53,7 +53,7 @@ zpřístupnit jen to, co s nimi sdílíte, zatímco vše ostatní zůstává uvn
 dat, na notebooku nebo na jednom serveru. Takto si Dokumi můžete vyzkoušet už dnes.</li>
 <li class=""><strong>Vaše vlastní servery.</strong> Pro produkční provoz se plánuje instalace pomocí Helm chartu na libovolný Kubernetes
 na vašem vlastním hardwaru nebo ve virtualizaci. Chart vzniká pro pilotní fázi.</li>
-<li class=""><strong>Kubernetes v cloudu podle vaší volby.</strong> Stejný chart je plánovaný pro spravované služby Kubernetes veřejných cloudů
+<li class=""><strong>Kubernetes v cloudu podle vaší volby.</strong> Stejný chart je plánovaný pro managed Kubernetes ve veřejných cloudech
 a později pro poskytovatele evropských suverénních cloudů.</li>
 <li class=""><strong>Provoz za vás.</strong> Hostovaná služba Dokumi, běžící výhradně v regionech EU, je plánovaná pro v2.</li>
 </ul>
@@ -69,10 +69,10 @@ aplikace a nikdy nejste vázaní na naše obrazovky.</p>
 <ul>
 <li class=""><strong>OpenAPI</strong> popisuje veřejné API.</li>
 <li class=""><strong>OpenID Connect</strong> přihlašuje uživatele.</li>
-<li class=""><strong>Rozhraní S3</strong> připojuje objektová úložiště mnoha výrobců.</li>
+<li class=""><strong>Rozhraní S3</strong> připojuje object storage mnoha výrobců.</li>
 <li class=""><strong>JSON Schema</strong> popisuje konfigurační soubory.</li>
 <li class=""><strong>FEEL</strong>, jazyk výrazů standardu DMN, slouží k zápisu obchodních pravidel.</li>
-<li class=""><strong>Syslog a CloudEvents</strong> průběžně předávají auditní záznam do systému pro bezpečnostní monitoring.</li>
+<li class=""><strong>Syslog a CloudEvents</strong> průběžně předávají auditní záznam do systému pro bezpečnostní monitoring (SIEM).</li>
 <li class=""><strong>Časová razítka podle RFC 3161</strong> od autority časových razítek dokládají, kdy archivované soubory existovaly v
 nezměněné podobě.</li>
 </ul>
