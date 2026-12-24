@@ -1,7 +1,7 @@
 # The security contact of the Dokumi project (RFC 9116). Each Dokumi installation serves its own, which names
 # its operator and this file as upstream.
 Contact: mailto:security@dokumi.eu
-Expires: 2027-06-21T00:00:00Z
+Expires: 2027-06-22T00:00:00Z
 Preferred-Languages: en, cs
 Policy: https://dokumi.eu/security/
 Canonical: https://dokumi.eu/.well-known/security.txt
