@@ -1,0 +1,3042 @@
+{
+  "schema": 1,
+  "snapshot": "2026-12-30T08:41:58.956Z",
+  "capabilities": [
+    {
+      "key": "CAP-AGT-ADM",
+      "epic": "EPIC-AGT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-AGT-DEF",
+      "epic": "EPIC-AGT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-AGT-GOV",
+      "epic": "EPIC-AGT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-AGT-MCP",
+      "epic": "EPIC-AGT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-AGT-TRG",
+      "epic": "EPIC-AGT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-ACC",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 10,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-ARC-ADM",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 20,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-ARC-API",
+      "epic": "EPIC-ARCHIVE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-ARCH",
+      "epic": "EPIC-ARCHIVE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 9,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-AUD",
+      "epic": "EPIC-ARCHIVE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-CACHE",
+      "epic": "EPIC-ARCHIVE",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-ARC-COLL",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-ARC-DR",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-ARC-ENC",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-ARC-EVID",
+      "epic": "EPIC-ARCHIVE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 15,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-HOLD",
+      "epic": "EPIC-ARCHIVE",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-ARC-INT",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-ARC-ITEM",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-ARC-MIG",
+      "epic": "EPIC-ARCHIVE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-RED",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-ARC-REPL",
+      "epic": "EPIC-ARCHIVE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-RET",
+      "epic": "EPIC-ARCHIVE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 8,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-SDA",
+      "epic": "EPIC-ARCHIVE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ARC-STOR",
+      "epic": "EPIC-ARCHIVE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CLF-AUD",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CLF-CRT",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CLF-MRK",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-CLF-PKG",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CLF-REG",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-CLF-REV",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-CMP-ACC",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-API",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-BAT",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-CTR",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-DAT",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-DLV",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-JIT",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-LCY",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-LIB",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-MIG",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-OUT",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-ROL",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-SIG",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-STY",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CMP-TPL",
+      "epic": "EPIC-COMPOSE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-ACC",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 2,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CNT-ANN",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-ATC",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 9
+      }
+    },
+    {
+      "key": "CAP-CNT-ATT",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-CNT-BIN",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CNT-BLK",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CNT-CLS",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-CMP",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CNT-CPD",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-DIF",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-DRW",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-DT",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-CNT-EDT",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CNT-FRM",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 13,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CNT-IMP",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-CNT-ITEM",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-CNT-LAY",
+      "epic": "EPIC-CONTENT",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 6,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-LKP",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 21,
+        "open": 8
+      }
+    },
+    {
+      "key": "CAP-CNT-MAIL",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CNT-MOB",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-NAV",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 8,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CNT-NUM",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CNT-REN",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CNT-REP",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 9
+      }
+    },
+    {
+      "key": "CAP-CNT-SIG",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-SOC",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-STD",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-STO",
+      "epic": "EPIC-CONTENT",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 2,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-TPL",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-TXT",
+      "epic": "EPIC-CONTENT",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CNT-VER",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CNT-VIEW",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 20,
+        "open": 8
+      }
+    },
+    {
+      "key": "CAP-CNT-VWR",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CNT-WS",
+      "epic": "EPIC-CONTENT",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-CNT-WSM",
+      "epic": "EPIC-CONTENT",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CORE-AAC",
+      "epic": "EPIC-SECURITY",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-CORE-ACL",
+      "epic": "EPIC-SECURITY",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 16,
+        "open": 10
+      }
+    },
+    {
+      "key": "CAP-CORE-API",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 15,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-CORE-AST",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CORE-AUD",
+      "epic": "EPIC-SECURITY",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CORE-AUTH",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 8
+      }
+    },
+    {
+      "key": "CAP-CORE-CAL",
+      "epic": "EPIC-CORE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CORE-CFG",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CORE-DIAG",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CORE-DLG",
+      "epic": "EPIC-CORE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CORE-EXPR",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CORE-EXT",
+      "epic": "EPIC-CORE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 2,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CORE-IDN",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 16,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-CORE-INT",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 21,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CORE-JOB",
+      "epic": "EPIC-CORE",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CORE-JUR",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CORE-LLM",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CORE-LOCK",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CORE-MCP",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-CORE-NTF",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 14,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-CORE-ODATA",
+      "epic": "EPIC-CORE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CORE-REM",
+      "epic": "EPIC-CORE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CORE-SEC",
+      "epic": "EPIC-SECURITY",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-CORE-SENS",
+      "epic": "EPIC-SECURITY",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-CORE-SENS-STAT",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-CORE-SRCH",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 18,
+        "open": 15
+      }
+    },
+    {
+      "key": "CAP-CORE-SVC",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-CORE-TEN",
+      "epic": "EPIC-CORE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 12,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-CZ-ISDS",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-ENG-CAD",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-ENG-CRS",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-ENG-DRW",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-ENG-PKG",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-ENG-REG",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-ENG-RPT",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-ENG-STA",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-ENG-TQ",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-ENG-TRN",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-ENG-VDR",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-EU-EDEL",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-FLOW-API",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 8
+      }
+    },
+    {
+      "key": "CAP-FLOW-AUTO",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 8
+      }
+    },
+    {
+      "key": "CAP-FLOW-DEF",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 18,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-FLOW-FORM",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 10,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-FLOW-GEN",
+      "epic": "EPIC-FLOW",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-FLOW-LIB",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-FLOW-MAIL",
+      "epic": "EPIC-FLOW",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-FLOW-MON",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 17,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-FLOW-PTASK",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-FLOW-QMS",
+      "epic": "EPIC-FLOW",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-FLOW-REV",
+      "epic": "EPIC-FLOW",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-FLOW-SIGN",
+      "epic": "EPIC-FLOW",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-FLOW-STATE",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 14,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-FLOW-STEP",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 15,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-FLOW-TASK",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-FLOW-TIME",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-FLOW-TRIG",
+      "epic": "EPIC-FLOW",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-FLOW-VER",
+      "epic": "EPIC-FLOW",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 3,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-BI",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-BRG",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-COL",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-CRM",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-DESK",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-DLV",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 24,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-INT-GEN",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-INT-HR",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-M365",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-MCP",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-INT-MIG",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-OUT",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": "PI-3",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-INT-PNL",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-ROLE",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-SHR",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 11
+      }
+    },
+    {
+      "key": "CAP-INT-SPO",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-INT-TEAMS",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PIPE-ACC",
+      "epic": "EPIC-PIPELINE",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-PIPE-BAT",
+      "epic": "EPIC-PIPELINE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PIPE-BC",
+      "epic": "EPIC-PIPELINE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PIPE-CLS",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-PIPE-CNV",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 14,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-PIPE-DEF",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 15,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PIPE-EXT",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 10,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-PIPE-IMG",
+      "epic": "EPIC-PIPELINE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PIPE-IN",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 13,
+        "open": 9
+      }
+    },
+    {
+      "key": "CAP-PIPE-ING",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PIPE-LRN",
+      "epic": "EPIC-PIPELINE",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PIPE-OCR",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 13,
+        "open": 9
+      }
+    },
+    {
+      "key": "CAP-PIPE-OPS",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-PIPE-OUT",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 7,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-PIPE-SCAN",
+      "epic": "EPIC-PIPELINE",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PIPE-SEP",
+      "epic": "EPIC-PIPELINE",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-PIPE-STEP",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PIPE-VAL",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 8,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-PIPE-VQ",
+      "epic": "EPIC-PIPELINE",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 2,
+        "open": 10
+      }
+    },
+    {
+      "key": "CAP-PL-EDOR",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 2,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PLAT-ACC",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PLAT-API",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-PLAT-BAK",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-PLAT-CI",
+      "epic": "EPIC-PLATFORM",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 8,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PLAT-CONC",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 4,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PLAT-DATA",
+      "epic": "EPIC-PLATFORM",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-PLAT-DEP",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 9,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-PLAT-DOC",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-PLAT-DR",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-PLAT-EDGE",
+      "epic": "EPIC-PLATFORM",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PLAT-HA",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-PLAT-I18N",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PLAT-ISO",
+      "epic": "EPIC-CLF",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-PLAT-LIM",
+      "epic": "EPIC-PLATFORM",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 3,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PLAT-OBS",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 10,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-PLAT-OBS-DASH",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 19
+      }
+    },
+    {
+      "key": "CAP-PLAT-OPS",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 8,
+        "open": 10
+      }
+    },
+    {
+      "key": "CAP-PLAT-QUAL",
+      "epic": "EPIC-PLATFORM",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 12,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PLAT-RUN",
+      "epic": "EPIC-PLATFORM",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-PLAT-SCAL",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 14,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-PLAT-SEC",
+      "epic": "EPIC-SECURITY",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 12,
+        "open": 14
+      }
+    },
+    {
+      "key": "CAP-PLAT-SITE",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 13,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-PLAT-STOR",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 2,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-PLAT-SUP",
+      "epic": "EPIC-SECURITY",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 2
+      }
+    },
+    {
+      "key": "CAP-PLAT-TEST",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 16,
+        "open": 17
+      }
+    },
+    {
+      "key": "CAP-PLAT-THROUGHPUT",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 2,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-PLAT-TIME",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-PLAT-VOL",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-PLAT-WEB",
+      "epic": "EPIC-PLATFORM",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 5,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-QUA-ACK",
+      "epic": "EPIC-QUA",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 11,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-QUA-AUD",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-QUA-CMP",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 12
+      }
+    },
+    {
+      "key": "CAP-QUA-COPY",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-QUA-DOC",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 9
+      }
+    },
+    {
+      "key": "CAP-QUA-MTX",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 5
+      }
+    },
+    {
+      "key": "CAP-QUA-OFF",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-QUA-PKG",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-QUA-RPT",
+      "epic": "EPIC-QUA",
+      "state": "planned",
+      "programIncrement": "PI-2",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-QUA-TRN",
+      "epic": "EPIC-QUA",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 4
+      }
+    },
+    {
+      "key": "CAP-REC-AUD",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-BLK",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-CLS",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-DEC",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-DSH",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": "PI-3",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-REC-DSP",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-HLD",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-INT",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-NAT",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-PHY",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-ROL",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-SCH",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-SDA",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-TRF",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-VIT",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REC-XRF",
+      "epic": "EPIC-RECORDS",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-REG-OFFICE",
+      "epic": "EPIC-REGISTRY",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 3,
+        "open": 7
+      }
+    },
+    {
+      "key": "CAP-REG-RM",
+      "epic": "EPIC-REGISTRY",
+      "state": "planned",
+      "programIncrement": "PI-3",
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 11
+      }
+    },
+    {
+      "key": "CAP-SAP-ADD",
+      "epic": "EPIC-SAP",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 7,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-AL",
+      "epic": "EPIC-SAP",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 24,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-SAP-BAR",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-CERT",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-CMIS",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-CON",
+      "epic": "EPIC-SAP",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 6,
+        "open": 6
+      }
+    },
+    {
+      "key": "CAP-SAP-CS",
+      "epic": "EPIC-SAP",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 10,
+        "open": 3
+      }
+    },
+    {
+      "key": "CAP-SAP-DEC",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-DECL",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-EVT",
+      "epic": "EPIC-SAP",
+      "state": "available",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": "v2",
+      "features": {
+        "done": 5,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-HR",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-IAM",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-ILM",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-INV",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-MIG",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-PERM",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-PRN",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-SYNC",
+      "epic": "EPIC-SAP",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v2",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    },
+    {
+      "key": "CAP-SAP-WS",
+      "epic": "EPIC-SAP",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 23,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-SK-UPVS",
+      "epic": "EPIC-INTEGRATIONS",
+      "state": "in-progress",
+      "programIncrement": null,
+      "phase": null,
+      "extendedIn": null,
+      "features": {
+        "done": 1,
+        "open": 1
+      }
+    },
+    {
+      "key": "CAP-UI-GEN",
+      "epic": "EPIC-GENUI",
+      "state": "planned",
+      "programIncrement": null,
+      "phase": "v3",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 0
+      }
+    }
+  ]
+}

@@ -6,8 +6,8 @@
 <title data-rh="true">How it works | Dokumi</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://dokumi.eu/social.png"><meta data-rh="true" name="twitter:image" content="https://dokumi.eu/social.png"><meta data-rh="true" property="og:url" content="https://dokumi.eu/how-it-works/"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" property="og:locale:alternate" content="cs"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="pl"><meta data-rh="true" property="og:locale:alternate" content="sk"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:site_name" content="Dokumi"><meta data-rh="true" property="og:title" content="How it works | Dokumi"><meta data-rh="true" name="description" content="How Dokumi is built, where it runs, and the open standards and public API it rests on."><meta data-rh="true" property="og:description" content="How Dokumi is built, where it runs, and the open standards and public API it rests on."><link data-rh="true" rel="icon" href="/brand/dokumi-symbol.svg"><link data-rh="true" rel="canonical" href="https://dokumi.eu/how-it-works/"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="en"><link data-rh="true" rel="alternate" href="https://dokumi.eu/cs/how-it-works/" hreflang="cs"><link data-rh="true" rel="alternate" href="https://dokumi.eu/de/how-it-works/" hreflang="de"><link data-rh="true" rel="alternate" href="https://dokumi.eu/pl/how-it-works/" hreflang="pl"><link data-rh="true" rel="alternate" href="https://dokumi.eu/sk/how-it-works/" hreflang="sk"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="x-default"><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;">
 <meta name="referrer" content="no-referrer">
 <script src="/language.js" data-base-url="/" data-locales="en cs de pl sk"></script><link rel="stylesheet" href="/assets/css/styles.4e016258.css">
-<script src="/assets/js/runtime~main.007116d6.js" defer="defer"></script>
-<script src="/assets/js/main.28750a7f.js" defer="defer"></script>
+<script src="/assets/js/runtime~main.e2f8d73b.js" defer="defer"></script>
+<script src="/assets/js/main.718746fa.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -50,7 +50,8 @@ installation.</p>
 <li class=""><strong>A trial on one machine.</strong> One command with Docker Compose starts Dokumi together with everything it needs and
 demo data, on a laptop or a single server. This is how you can try Dokumi today.</li>
 <li class=""><strong>Your own servers.</strong> For production, Dokumi is planned to run on any Kubernetes on your own hardware or
-virtualisation, installed with a Helm chart. The chart is being built for the pilot phase.</li>
+virtualisation, installed with a Helm chart. The chart installs Dokumi today; what it still needs for production is
+listed <a href="#kubernetes" class="">below</a>.</li>
 <li class=""><strong>A Kubernetes cloud of your choice.</strong> The same chart is planned for the managed Kubernetes services of the public
 clouds, and later for European sovereign cloud providers.</li>
 <li class=""><strong>Hosted for you.</strong> A hosted Dokumi service, running in EU regions only, is planned for v2.</li>
@@ -58,6 +59,25 @@ clouds, and later for European sovereign cloud providers.</li>
 <p>The same image runs either as one container with all its parts, for a trial or a small installation, or split by task
 over many servers that each scale on their own. Moving from one shape to the other is designed to be a change of
 configuration, without moving any data.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kubernetes">Dokumi on Kubernetes<a href="#kubernetes" class="hash-link" aria-label="Direct link to Dokumi on Kubernetes" title="Direct link to Dokumi on Kubernetes" translate="no">​</a></h3>
+<p>Kubernetes is open software that runs applications on a group of servers and starts them again elsewhere when a server
+fails. For Dokumi there is one installation package, a Helm chart. This is what it does today:</p>
+<ul>
+<li class=""><strong>One package for every size.</strong> The same chart installs Dokumi as one container or split by task, each part with as
+many copies as it needs. Switching between the two is a change of configuration; no data moves.</li>
+<li class=""><strong>Standard Kubernetes only.</strong> The chart supports Kubernetes 1.34 to 1.37 and uses nothing that belongs to one cloud
+provider. When the chart changes, it is installed on the oldest and the newest of these versions as a test.</li>
+<li class=""><strong>Your services or included ones.</strong> Connect the PostgreSQL database, search engine and S3-compatible storage you
+already run, or let the chart start its own. The included file storage is for trials only.</li>
+<li class=""><strong>A database that survives a failure.</strong> The included PostgreSQL can run as three copies: when one fails, another takes
+over.</li>
+<li class=""><strong>Database backups that are tested.</strong> Once you connect storage for backups, the included database is backed up
+continuously and encrypted, and can be restored to any moment of the last 30 days by default. The backups are locked
+against deletion, and a test restore runs every month.</li>
+</ul>
+<p>Still planned for the pilot phase: a ready-made set of production settings, tests in the public clouds, load tests on
+the <a class="" href="/running/#servers">standard and large sizes</a>, and the first release. Until then, use the chart to try Dokumi, not
+for production.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="standards">Open standards and one public API<a href="#standards" class="hash-link" aria-label="Direct link to Open standards and one public API" title="Direct link to Open standards and one public API" translate="no">​</a></h2>
 <p>Everything Dokumi does is in one public REST API, described in an OpenAPI document. The web UI, integrations and, as
 planned, AI agents all use this same API. Every call runs with the rights of an identified person or service account,
@@ -71,15 +91,15 @@ own applications on Dokumi and are never tied to our screens.</p>
 <li class=""><strong>JSON Schema</strong> describes configuration files.</li>
 <li class=""><strong>FEEL</strong>, the expression language of the DMN standard, writes business rules.</li>
 <li class=""><strong>Syslog and CloudEvents</strong> stream the audit trail to a security monitoring system.</li>
+<li class=""><strong>BPMN 2.0</strong> describes business processes.</li>
+<li class=""><strong>MCP</strong> connects AI assistants.</li>
 <li class=""><strong>RFC 3161 timestamps</strong> from a timestamp authority prove when archived files existed unchanged.</li>
+<li class=""><strong>RFC 4998 evidence records</strong> prove that archived documents are unchanged.</li>
 </ul>
 <p>Open standards planned for the coming phases:</p>
 <ul>
 <li class=""><strong>SAML 2.0 and SCIM</strong> for signing in and taking over users and groups from your directory;</li>
-<li class=""><strong>BPMN 2.0</strong> for business processes;</li>
 <li class=""><strong>CMIS 1.1 and WebDAV</strong> for access from other applications and from the desktop;</li>
-<li class=""><strong>MCP</strong> for AI assistants;</li>
-<li class=""><strong>RFC 4998 evidence records</strong> for proof that archived documents are unchanged;</li>
 <li class=""><strong>PDF/A</strong> for long-term formats and <strong>OAIS</strong> for archival packages;</li>
 <li class=""><strong>SAP ArchiveLink and SAP ILM</strong> for SAP.</li>
 </ul>

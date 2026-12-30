@@ -6,8 +6,8 @@
 <title data-rh="true">Ako to funguje | Dokumi</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://dokumi.eu/sk/social.png"><meta data-rh="true" name="twitter:image" content="https://dokumi.eu/sk/social.png"><meta data-rh="true" property="og:url" content="https://dokumi.eu/sk/how-it-works/"><meta data-rh="true" property="og:locale" content="sk"><meta data-rh="true" property="og:locale:alternate" content="en"><meta data-rh="true" property="og:locale:alternate" content="cs"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="pl"><meta data-rh="true" name="docusaurus_locale" content="sk"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="sk"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:site_name" content="Dokumi"><meta data-rh="true" property="og:title" content="Ako to funguje | Dokumi"><meta data-rh="true" name="description" content="Ako je Dokumi postavené, kde beží a na ktorých otvorených štandardoch a verejnom API stojí."><meta data-rh="true" property="og:description" content="Ako je Dokumi postavené, kde beží a na ktorých otvorených štandardoch a verejnom API stojí."><link data-rh="true" rel="icon" href="/sk/brand/dokumi-symbol.svg"><link data-rh="true" rel="canonical" href="https://dokumi.eu/sk/how-it-works/"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="en"><link data-rh="true" rel="alternate" href="https://dokumi.eu/cs/how-it-works/" hreflang="cs"><link data-rh="true" rel="alternate" href="https://dokumi.eu/de/how-it-works/" hreflang="de"><link data-rh="true" rel="alternate" href="https://dokumi.eu/pl/how-it-works/" hreflang="pl"><link data-rh="true" rel="alternate" href="https://dokumi.eu/sk/how-it-works/" hreflang="sk"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="x-default"><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;">
 <meta name="referrer" content="no-referrer">
 <script src="/language.js" data-base-url="/" data-locales="en cs de pl sk"></script><link rel="stylesheet" href="/sk/assets/css/styles.aed278c0.css">
-<script src="/sk/assets/js/runtime~main.79bed929.js" defer="defer"></script>
-<script src="/sk/assets/js/main.7c21eece.js" defer="defer"></script>
+<script src="/sk/assets/js/runtime~main.2fe3870e.js" defer="defer"></script>
+<script src="/sk/assets/js/main.6abe9ffb.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -54,7 +54,8 @@ veľkostí.</p>
 <li class=""><strong>Vyskúšanie na jednom počítači.</strong> Jediný príkaz Docker Compose spustí Dokumi so všetkým, čo potrebuje, vrátane
 ukážkových údajov, na notebooku alebo na jednom serveri. Takto si Dokumi môžete vyskúšať už dnes.</li>
 <li class=""><strong>Vaše vlastné servery.</strong> Pre produkčnú prevádzku sa plánuje, že Dokumi pobeží na ľubovoľnom Kubernetes na vašom
-vlastnom hardvéri alebo virtualizácii, nainštalované pomocou Helm chartu. Chart vzniká pre pilotnú fázu.</li>
+vlastnom hardvéri alebo virtualizácii, nainštalované pomocou Helm chartu. Chart už dnes Dokumi nainštaluje; čo mu do
+produkčnej prevádzky chýba, nájdete <a href="#kubernetes" class="">nižšie</a>.</li>
 <li class=""><strong>Kubernetes v cloude podľa vášho výberu.</strong> Ten istý chart je plánovaný pre spravované služby Kubernetes verejných
 cloudov a neskôr pre poskytovateľov európskych suverénnych cloudov.</li>
 <li class=""><strong>Prevádzka za vás.</strong> Hostovaná služba Dokumi, ktorá beží výhradne v regiónoch EÚ, je plánovaná pre v2.</li>
@@ -62,6 +63,26 @@ cloudov a neskôr pre poskytovateľov európskych suverénnych cloudov.</li>
 <p>Ten istý image beží buď ako jeden container so všetkými svojimi časťami, na vyskúšanie alebo pre malú inštaláciu,
 alebo rozdelený podľa úloh na mnoho serverov, z ktorých sa každý škáluje samostatne. Prechod z jednej podoby do druhej
 je navrhnutý ako zmena konfigurácie, bez presunu akýchkoľvek údajov.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kubernetes">Dokumi na Kubernetes<a href="#kubernetes" class="hash-link" aria-label="Priamy odkaz na Dokumi na Kubernetes" title="Priamy odkaz na Dokumi na Kubernetes" translate="no">​</a></h3>
+<p>Kubernetes je otvorený softvér, ktorý prevádzkuje aplikácie na skupine serverov, a keď niektorý server vypadne, spustí
+ich znova inde. Pre Dokumi existuje jeden inštalačný balík, Helm chart. Dnes dokáže toto:</p>
+<ul>
+<li class=""><strong>Jeden balík pre každú veľkosť.</strong> Ten istý chart nainštaluje Dokumi ako jeden container, alebo rozdelené podľa úloh,
+kde každá časť beží v toľkých kópiách, koľko potrebuje. Prechod medzi oboma podobami je zmena konfigurácie, žiadne
+údaje sa nepresúvajú.</li>
+<li class=""><strong>Len štandardný Kubernetes.</strong> Chart podporuje Kubernetes 1.34 až 1.37 a nepoužíva nič, čo patrí jedinému
+poskytovateľovi cloudu. Keď sa chart zmení, skúšobne sa nainštaluje na najstaršiu aj najnovšiu z týchto verzií.</li>
+<li class=""><strong>Vaše služby, alebo pribalené.</strong> Pripojte databázu PostgreSQL, vyhľadávač a úložisko kompatibilné s S3, ktoré už
+prevádzkujete, alebo nechajte chart spustiť vlastné. Pribalené úložisko súborov je určené len na vyskúšanie.</li>
+<li class=""><strong>Databáza, ktorá prežije výpadok.</strong> Pribalený PostgreSQL môže bežať v troch kópiách: keď jedna vypadne, prácu
+prevezme iná.</li>
+<li class=""><strong>Overované zálohy databázy.</strong> Keď pripojíte úložisko na zálohy, pribalená databáza sa zálohuje priebežne a šifrovane
+a dá sa obnoviť k ľubovoľnému okamihu, v predvolenom nastavení za posledných 30 dní. Zálohy sú zamknuté proti zmazaniu
+a každý mesiac prebehne skúšobná obnova.</li>
+</ul>
+<p>Pre pilotnú fázu sa ešte plánuje hotová sada nastavení pre produkčnú prevádzku, testy vo verejných cloudoch, záťažové
+testy na <a class="" href="/sk/running/#servers">štandardnej a veľkej veľkosti</a> a prvý release. Dovtedy chart používajte na vyskúšanie
+Dokumi, nie na produkčnú prevádzku.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="standards">Otvorené štandardy a jedno verejné API<a href="#standards" class="hash-link" aria-label="Priamy odkaz na Otvorené štandardy a jedno verejné API" title="Priamy odkaz na Otvorené štandardy a jedno verejné API" translate="no">​</a></h2>
 <p>Všetko, čo Dokumi robí, je v jednom verejnom REST API opísanom dokumentom OpenAPI. Webové rozhranie, integrácie
 a podľa plánu aj AI agenti používajú to isté API. Každé volanie beží s oprávneniami identifikovanej osoby alebo
@@ -75,16 +96,16 @@ môžete nad Dokumi stavať vlastné aplikácie a nikdy nie ste viazaní na naš
 <li class=""><strong>JSON Schema</strong> opisuje konfiguračné súbory.</li>
 <li class=""><strong>FEEL</strong>, jazyk výrazov štandardu DMN, slúži na zápis obchodných pravidiel.</li>
 <li class=""><strong>Syslog a CloudEvents</strong> priebežne odovzdávajú auditnú stopu do systému na bezpečnostný monitoring.</li>
+<li class=""><strong>BPMN 2.0</strong> opisuje firemné procesy.</li>
+<li class=""><strong>MCP</strong> pripája AI asistentov.</li>
 <li class=""><strong>Časové pečiatky podľa RFC 3161</strong> od autority časových pečiatok dokazujú, kedy archivované súbory existovali v
 nezmenenej podobe.</li>
+<li class=""><strong>Dôkazné záznamy podľa RFC 4998</strong> dokazujú, že archivované dokumenty zostali nezmenené.</li>
 </ul>
 <p>Otvorené štandardy plánované pre ďalšie fázy:</p>
 <ul>
 <li class=""><strong>SAML 2.0 a SCIM</strong> na prihlasovanie a preberanie používateľov a skupín z vášho adresára;</li>
-<li class=""><strong>BPMN 2.0</strong> pre firemné procesy;</li>
 <li class=""><strong>CMIS 1.1 a WebDAV</strong> na prístup z iných aplikácií a z desktopu;</li>
-<li class=""><strong>MCP</strong> pre AI asistentov;</li>
-<li class=""><strong>dôkazné záznamy podľa RFC 4998</strong> ako dôkaz, že archivované dokumenty zostali nezmenené;</li>
 <li class=""><strong>PDF/A</strong> pre dlhodobé formáty a <strong>OAIS</strong> pre archívne balíky;</li>
 <li class=""><strong>SAP ArchiveLink a SAP ILM</strong> pre SAP.</li>
 </ul>

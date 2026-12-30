@@ -6,8 +6,8 @@
 <title data-rh="true">Jak to działa | Dokumi</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://dokumi.eu/pl/social.png"><meta data-rh="true" name="twitter:image" content="https://dokumi.eu/pl/social.png"><meta data-rh="true" property="og:url" content="https://dokumi.eu/pl/how-it-works/"><meta data-rh="true" property="og:locale" content="pl"><meta data-rh="true" property="og:locale:alternate" content="en"><meta data-rh="true" property="og:locale:alternate" content="cs"><meta data-rh="true" property="og:locale:alternate" content="de"><meta data-rh="true" property="og:locale:alternate" content="sk"><meta data-rh="true" name="docusaurus_locale" content="pl"><meta data-rh="true" name="docusaurus_tag" content="default"><meta data-rh="true" name="docsearch:language" content="pl"><meta data-rh="true" name="docsearch:docusaurus_tag" content="default"><meta data-rh="true" property="og:site_name" content="Dokumi"><meta data-rh="true" property="og:title" content="Jak to działa | Dokumi"><meta data-rh="true" name="description" content="Jak zbudowane jest Dokumi, gdzie działa oraz na jakich otwartych standardach i publicznym API się opiera."><meta data-rh="true" property="og:description" content="Jak zbudowane jest Dokumi, gdzie działa oraz na jakich otwartych standardach i publicznym API się opiera."><link data-rh="true" rel="icon" href="/pl/brand/dokumi-symbol.svg"><link data-rh="true" rel="canonical" href="https://dokumi.eu/pl/how-it-works/"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="en"><link data-rh="true" rel="alternate" href="https://dokumi.eu/cs/how-it-works/" hreflang="cs"><link data-rh="true" rel="alternate" href="https://dokumi.eu/de/how-it-works/" hreflang="de"><link data-rh="true" rel="alternate" href="https://dokumi.eu/pl/how-it-works/" hreflang="pl"><link data-rh="true" rel="alternate" href="https://dokumi.eu/sk/how-it-works/" hreflang="sk"><link data-rh="true" rel="alternate" href="https://dokumi.eu/how-it-works/" hreflang="x-default"><meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;self&#39;">
 <meta name="referrer" content="no-referrer">
 <script src="/language.js" data-base-url="/" data-locales="en cs de pl sk"></script><link rel="stylesheet" href="/pl/assets/css/styles.ed3c04e0.css">
-<script src="/pl/assets/js/runtime~main.fa535428.js" defer="defer"></script>
-<script src="/pl/assets/js/main.4b5771bc.js" defer="defer"></script>
+<script src="/pl/assets/js/runtime~main.69eed15d.js" defer="defer"></script>
+<script src="/pl/assets/js/main.b039a74b.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -55,8 +55,9 @@ każdej wielkości.</p>
 <li class=""><strong>Wersja próbna na jednym komputerze.</strong> Jedno polecenie Docker Compose uruchamia Dokumi razem ze wszystkim, czego
 potrzebuje, i z danymi demonstracyjnymi, na laptopie lub pojedynczym serwerze. W ten sposób możesz wypróbować Dokumi
 już dziś.</li>
-<li class=""><strong>Twoje własne serwery.</strong> W środowisku produkcyjnym Dokumi ma działać na dowolnym Kubernetes na Twoim własnym
-sprzęcie lub w wirtualizacji, instalowane za pomocą chartu Helm. Chart jest budowany na fazę pilotażu.</li>
+<li class=""><strong>Twoje własne serwery.</strong> W środowisku produkcyjnym Dokumi ma działać na dowolnym Kubernetes na Twoim własnym sprzęcie
+lub w wirtualizacji, instalowane za pomocą chartu Helm. Chart już dziś instaluje Dokumi; czego brakuje mu do użycia
+produkcyjnego, opisujemy <a href="#kubernetes" class="">poniżej</a>.</li>
 <li class=""><strong>Wybrana przez Ciebie chmura z Kubernetes.</strong> Ten sam chart jest planowany dla zarządzanych usług Kubernetes
 w chmurach publicznych, a później dla europejskich dostawców suwerennej chmury.</li>
 <li class=""><strong>Hostowane dla Ciebie.</strong> Hostowana usługa Dokumi, działająca wyłącznie w regionach UE, jest planowana w v2.</li>
@@ -64,6 +65,26 @@ w chmurach publicznych, a później dla europejskich dostawców suwerennej chmur
 <p>Ten sam obraz działa albo jako jeden kontener ze wszystkimi częściami, w wersji próbnej lub w małej instalacji, albo
 podzielony według zadań na wiele serwerów, z których każdy skaluje się niezależnie. Przejście z jednej postaci do
 drugiej ma być zmianą konfiguracji, bez przenoszenia jakichkolwiek danych.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="kubernetes">Dokumi na Kubernetes<a href="#kubernetes" class="hash-link" aria-label="Bezpośredni link do Dokumi na Kubernetes" title="Bezpośredni link do Dokumi na Kubernetes" translate="no">​</a></h3>
+<p>Kubernetes to otwarte oprogramowanie, które uruchamia aplikacje na grupie serwerów, a gdy któryś serwer ulegnie awarii,
+uruchamia je ponownie gdzie indziej. Dla Dokumi istnieje jeden pakiet instalacyjny, chart Helm. Oto co potrafi dziś:</p>
+<ul>
+<li class=""><strong>Jeden pakiet dla każdej wielkości.</strong> Ten sam chart instaluje Dokumi jako jeden kontener albo z podziałem według
+zadań, gdzie każda część działa w tylu kopiach, ilu potrzebuje. Przejście między tymi postaciami to zmiana
+konfiguracji; żadne dane nie są przenoszone.</li>
+<li class=""><strong>Tylko standardowy Kubernetes.</strong> Chart obsługuje Kubernetes od 1.34 do 1.37 i nie używa niczego, co należy do jednego
+dostawcy chmury. Gdy chart się zmienia, jest testowo instalowany na najstarszej i najnowszej z tych wersji.</li>
+<li class=""><strong>Twoje usługi albo dołączone.</strong> Podłącz bazę danych PostgreSQL, wyszukiwarkę i magazyn zgodny z S3, z których już
+korzystasz, albo pozwól chartowi uruchomić własne. Dołączony magazyn plików służy tylko do wypróbowania.</li>
+<li class=""><strong>Baza danych, która przetrwa awarię.</strong> Dołączony PostgreSQL może działać w trzech kopiach: gdy jedna ulegnie awarii,
+pracę przejmuje inna.</li>
+<li class=""><strong>Sprawdzane kopie zapasowe bazy danych.</strong> Gdy podłączysz magazyn na kopie zapasowe, dołączona baza danych jest
+zabezpieczana na bieżąco i z szyfrowaniem, a można ją odtworzyć do dowolnej chwili, domyślnie z ostatnich 30 dni.
+Kopie są zablokowane przed usunięciem, a co miesiąc odbywa się próbne odtworzenie.</li>
+</ul>
+<p>Na fazę pilotażu planujemy jeszcze gotowy zestaw ustawień produkcyjnych, testy w chmurach publicznych, testy
+obciążeniowe dla <a class="" href="/pl/running/#servers">wielkości standardowej i dużej</a> oraz pierwsze wydanie. Do tego czasu chart służy do
+wypróbowania Dokumi, a nie do użycia produkcyjnego.</p>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="standards">Otwarte standardy i jedno publiczne API<a href="#standards" class="hash-link" aria-label="Bezpośredni link do Otwarte standardy i jedno publiczne API" title="Bezpośredni link do Otwarte standardy i jedno publiczne API" translate="no">​</a></h2>
 <p>Wszystko, co robi Dokumi, znajduje się w jednym publicznym REST API, opisanym w dokumencie OpenAPI. Interfejs webowy,
 integracje i, zgodnie z planem, agenci AI korzystają z tego samego API. Każde wywołanie działa z uprawnieniami
@@ -78,16 +99,16 @@ ekranami.</p>
 <li class=""><strong>JSON Schema</strong> opisuje pliki konfiguracyjne.</li>
 <li class=""><strong>FEEL</strong>, język wyrażeń standardu DMN, służy do zapisu reguł biznesowych.</li>
 <li class=""><strong>Syslog i CloudEvents</strong> przesyłają dziennik audytu do systemu monitorowania bezpieczeństwa.</li>
+<li class=""><strong>BPMN 2.0</strong> opisuje procesy biznesowe.</li>
+<li class=""><strong>MCP</strong> łączy asystentów AI.</li>
 <li class=""><strong>Znaczniki czasu RFC 3161</strong> z urzędu znacznika czasu dowodzą, kiedy zarchiwizowane pliki istniały w niezmienionej
 postaci.</li>
+<li class=""><strong>Rekordy dowodowe RFC 4998</strong> dowodzą, że zarchiwizowane dokumenty się nie zmieniły.</li>
 </ul>
 <p>Otwarte standardy planowane w kolejnych fazach:</p>
 <ul>
 <li class=""><strong>SAML 2.0 i SCIM</strong> do logowania oraz przejmowania użytkowników i grup z Twojego katalogu;</li>
-<li class=""><strong>BPMN 2.0</strong> do procesów biznesowych;</li>
 <li class=""><strong>CMIS 1.1 i WebDAV</strong> do dostępu z innych aplikacji i z pulpitu;</li>
-<li class=""><strong>MCP</strong> dla asystentów AI;</li>
-<li class=""><strong>rekordy dowodowe RFC 4998</strong> jako dowód, że zarchiwizowane dokumenty się nie zmieniły;</li>
 <li class=""><strong>PDF/A</strong> dla formatów długoterminowych i <strong>OAIS</strong> dla pakietów archiwalnych;</li>
 <li class=""><strong>SAP ArchiveLink i SAP ILM</strong> dla SAP.</li>
 </ul>
