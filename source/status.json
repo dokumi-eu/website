@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2026-12-30T08:41:58.956Z",
+  "snapshot": "2026-12-30T10:25:14.249Z",
   "capabilities": [
     {
       "key": "CAP-AGT-ADM",
@@ -586,8 +586,8 @@
       "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 11,
-        "open": 5
+        "done": 12,
+        "open": 4
       }
     },
     {
@@ -809,13 +809,13 @@
     {
       "key": "CAP-CNT-REN",
       "epic": "EPIC-CONTENT",
-      "state": "in-progress",
+      "state": "available",
       "programIncrement": null,
       "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 3,
-        "open": 1
+        "done": 4,
+        "open": 0
       }
     },
     {
