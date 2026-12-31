@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2026-12-31T13:54:23.187Z",
+  "snapshot": "2026-12-31T15:38:51.458Z",
   "capabilities": [
     {
       "key": "CAP-AGT-ADM",
@@ -857,7 +857,7 @@
       "extendedIn": null,
       "features": {
         "done": 6,
-        "open": 2
+        "open": 3
       }
     },
     {
