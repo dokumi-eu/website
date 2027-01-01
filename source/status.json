@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2027-01-01T18:37:22.713Z",
+  "snapshot": "2027-01-01T20:12:43.117Z",
   "capabilities": [
     {
       "key": "CAP-AGT-ADM",
@@ -1472,8 +1472,8 @@
       "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 17,
-        "open": 4
+        "done": 19,
+        "open": 2
       }
     },
     {
@@ -1919,12 +1919,12 @@
     {
       "key": "CAP-PL-EDOR",
       "epic": "EPIC-INTEGRATIONS",
-      "state": "in-progress",
+      "state": "available",
       "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 2,
-        "open": 1
+        "done": 3,
+        "open": 0
       }
     },
     {
