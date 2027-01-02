@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2027-01-02T13:00:53.289Z",
+  "snapshot": "2027-01-02T19:55:42.841Z",
   "capabilities": [
     {
       "key": "CAP-AGT-ADM",
@@ -1165,7 +1165,7 @@
       "extendedIn": null,
       "features": {
         "done": 19,
-        "open": 14
+        "open": 15
       }
     },
     {
@@ -1175,8 +1175,8 @@
       "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 11,
-        "open": 2
+        "done": 12,
+        "open": 1
       }
     },
     {
@@ -1820,12 +1820,12 @@
     {
       "key": "CAP-PIPE-ING",
       "epic": "EPIC-PIPELINE",
-      "state": "in-progress",
+      "state": "available",
       "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 4,
-        "open": 1
+        "done": 5,
+        "open": 0
       }
     },
     {
