@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "snapshot": "2027-01-01T20:12:43.117Z",
+  "snapshot": "2027-01-02T01:50:53.910Z",
   "capabilities": [
     {
       "key": "CAP-AGT-ADM",
@@ -560,7 +560,7 @@
       "extendedIn": null,
       "features": {
         "done": 0,
-        "open": 1
+        "open": 3
       }
     },
     {
@@ -846,7 +846,7 @@
       "extendedIn": null,
       "features": {
         "done": 21,
-        "open": 7
+        "open": 10
       }
     },
     {
@@ -901,7 +901,7 @@
       "extendedIn": null,
       "features": {
         "done": 16,
-        "open": 10
+        "open": 13
       }
     },
     {
@@ -1213,6 +1213,17 @@
       }
     },
     {
+      "key": "CAP-ENG-CHG",
+      "epic": "EPIC-ENG",
+      "state": "planned",
+      "phase": "MVP",
+      "extendedIn": null,
+      "features": {
+        "done": 0,
+        "open": 2
+      }
+    },
+    {
       "key": "CAP-ENG-CRS",
       "epic": "EPIC-ENG",
       "state": "planned",
@@ -1220,7 +1231,7 @@
       "extendedIn": null,
       "features": {
         "done": 0,
-        "open": 4
+        "open": 5
       }
     },
     {
@@ -1237,45 +1248,45 @@
     {
       "key": "CAP-ENG-PKG",
       "epic": "EPIC-ENG",
-      "state": "planned",
-      "phase": "v3",
+      "state": "in-progress",
+      "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 0,
-        "open": 2
+        "done": 1,
+        "open": 1
       }
     },
     {
       "key": "CAP-ENG-REG",
       "epic": "EPIC-ENG",
-      "state": "planned",
-      "phase": "v3",
+      "state": "in-progress",
+      "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 0,
-        "open": 5
+        "done": 2,
+        "open": 3
       }
     },
     {
       "key": "CAP-ENG-RPT",
       "epic": "EPIC-ENG",
-      "state": "planned",
-      "phase": "v3",
+      "state": "in-progress",
+      "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 0,
-        "open": 4
+        "done": 1,
+        "open": 3
       }
     },
     {
       "key": "CAP-ENG-STA",
       "epic": "EPIC-ENG",
-      "state": "planned",
-      "phase": "v3",
+      "state": "in-progress",
+      "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 0,
-        "open": 3
+        "done": 2,
+        "open": 1
       }
     },
     {
@@ -1293,22 +1304,22 @@
       "key": "CAP-ENG-TRN",
       "epic": "EPIC-ENG",
       "state": "planned",
-      "phase": "v3",
+      "phase": "MVP",
       "extendedIn": null,
       "features": {
         "done": 0,
-        "open": 6
+        "open": 9
       }
     },
     {
       "key": "CAP-ENG-VDR",
       "epic": "EPIC-ENG",
-      "state": "planned",
-      "phase": "v3",
+      "state": "in-progress",
+      "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 0,
-        "open": 3
+        "done": 1,
+        "open": 2
       }
     },
     {
@@ -1846,8 +1857,8 @@
       "phase": null,
       "extendedIn": null,
       "features": {
-        "done": 5,
-        "open": 6
+        "done": 7,
+        "open": 4
       }
     },
     {
